@@ -14,73 +14,73 @@ bgcolor=#RRGGBB (hexadecimal colour code)(Could transparency be relevant here?)
 “Error: description”
 
 # type=text 
-###Description: 
+### Description: 
 Displays text in the VR environment. The text is in a fixed position relative to the participant/VR goggles. (Is that called diegetic?). If duration=”buttonpress”, a button is shown, if duration is set to a number of milliseconds, there no button is shown. The button text is always “Continue” (for now ).
-###Parameters:
+### Parameters:
 text =a string of text using http://digitalnativestudios.com/textmeshpro/docs/
 duration=either a number indicating the duration in milliseconds, or “buttonpress” indicating that the text is shown on screen. If a duration is added, then the continue button will not be shown.
-###Return value:
+### Return value:
 “OnScreen” Is send when the text is presented on screen.
  “Continue” Is send when either the participant has clicked the Continue button or the duration has elapsed.
  “Error: description” Is send when the provided input cannot be processed.
 
-#type=360image 
-###Description: 
+# type=360image 
+### Description: 
 Displays a 360image in the VR environment. The image is in a fixed position relative to the participant/VR goggles. (Is that called diegetic?). Accepted image types are: .jpg and .png
-###Parameters:
+### Parameters:
 filename=the filename with extension as a string (e.g. “image.png”). 
 duration=either a number indicating the duration in milliseconds, or 0 indicating that this state waits for a user response.
-###Return value:
+### Return value:
 “OnScreen” Is send when the image is presented on the VR goggles.
  “Continue” Is send when either the participant has clicked the Continue button or the duration has elapsed.
  “Error: description” Is send when the provided input cannot be processed.
 
-#type=360video 
-###Description: 
+# type=360video 
+###D escription: 
 Displays a 360video in the VR environment. If the video is a 360 video then it is shown all around the participant. Accepted video formats are: .mp4 , .avi, .wmv
-###Parameters:
+### Parameters:
 filename=the filename with extension as a string (e.g. “video.mp4”). 
 duration=[deze gebruiken we dan niet meer, toch? De video speelt gewoon tot het eind].
-###Return value:
+### Return value:
 “OnScreen” Is send when the video is presented on the VR goggles.
  “Continue” Is send when the video has finished.
  “Error: description” Is send when the provided input cannot be processed.
 
-#type=valence 
-###Description: 
+# type=valence 
+### Description: 
 Shows a question with valence-type Self-assessment mannequins (SAM) as response options. There are 5 SAM options which can be expanded to 9 by adding neutral filler options in between. All answer options are buttons that have a highlight effect when pointed at, and can be selected through the controller trigger.
-###Parameters:
+### Parameters:
 question=a string of text. 
 nof_answers=5 or 9.
 label1=string of text
 labeln=string of text, where n = [1-nof_answers]
-###Return value:
+### Return value:
 “OnScreen” Is send when the question is presented on the VR goggles.
  “Answer=n” Is send when the participant has chosen an answer, where n = [1-nof_answers].
  “Error: description” Is send when the provided input cannot be processed.
 
-#type=arousal 
-###Description: 
+# type=arousal 
+### Description: 
 Shows a question with arousal-type Self-assessment mannequins (SAM) as response options. There are 5 SAM options which can be expanded to 9 by adding neutral filler options in between. All answer options are buttons that have a highlight effect when pointed at, and can be selected through the controller trigger.
-###Parameters:
+### Parameters:
 question=a string of text. 
 nof_answers=5 or 9.
 label1=string of text
 labeln=string of text, where n = [1-nof_answers]
-###Return value:
+### Return value:
 “OnScreen” Is send when the question is presented on the VR goggles.
  “Answer=n” Is send when the participant has chosen an answer, where n = [1-nof_answers].
  “Error: description” Is send when the provided input cannot be processed.
 
-#type=question 
-###Description: 
+# type=question 
+### Description: 
 Shows a question with neutral-type response options. All answer options are buttons that have a highlight effect when pointed at, and can be selected through the controller trigger.
-###Parameters:
+### Parameters:
 question=a string of text. 
 nof_answers=5 or 9.
 label1=string of text
 labeln=string of text, where n = [1-nof_answers]
-###Return value:
+### Return value:
 “OnScreen” Is send when the question is presented on the VR goggles.
  “Answer=n” Is send when the participant has chosen an answer, where n = [1-nof_answers].
  “Error: description” Is send when the provided input cannot be processed.

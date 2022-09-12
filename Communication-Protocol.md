@@ -36,7 +36,7 @@ duration=either a number indicating the duration in milliseconds, or 0 indicatin
  “Error: description” Is send when the provided input cannot be processed.
 
 # type=360video 
-###D escription: 
+### Description: 
 Displays a 360video in the VR environment. If the video is a 360 video then it is shown all around the participant. Accepted video formats are: .mp4 , .avi, .wmv
 ### Parameters:
 filename=the filename with extension as a string (e.g. “video.mp4”). 

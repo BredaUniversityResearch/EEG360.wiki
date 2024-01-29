@@ -28,7 +28,7 @@ duration=either a number indicating the duration in milliseconds, or “buttonpr
 ### Description: 
 Displays a 360image in the VR environment. The image is in a fixed position relative to the participant/VR goggles. (Is that called diegetic?). Accepted image types are: .jpg and .png
 ### Parameters:
-filename=the filename with extension as a string (e.g. “image.png”). \
+filename=the filename with extension as a string (e.g. image.png). \
 duration=either a number indicating the duration in milliseconds, or 0 indicating that this state waits for a user response. \
 rotation=value used to rotate an image around its center point, handy for showing images from different angles (e.g., “0,90,0”) 
 ### Return value:

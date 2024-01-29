@@ -34,7 +34,8 @@ rotation=value used to rotate an image around its center point, handy for showin
 ### Return value:
 “OnScreen” Is send when the image is presented on the VR goggles.\
 “Continue” Is send when either the participant has clicked the Continue button or the duration has elapsed.\
-“Error: description” Is send when the provided input cannot be processed.
+“Error: description” Is send when the provided input cannot be processed. \
+**Example**: type=360image|name=image.jpg|duration=0
 
 # type=360video 
 ### Description: 

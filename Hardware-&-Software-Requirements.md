@@ -6,9 +6,9 @@ OpenXR Compatible Headsets, tested with:
 At least 1 VR controller
 
 # Software
-Windows 10 or 11
-The build of the application
-Eprime (Version tbd)
+* Windows 10 or 11
+* The build of the application
+* Eprime (Version tbd)
 
 # Starting Session
 1. Make sure the configuration is correct (content location and EPrime address)

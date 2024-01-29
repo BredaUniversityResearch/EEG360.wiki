@@ -13,3 +13,4 @@ But, instead of running EPrime you do the following:
 3. Fill the address and port based on the Address and Port found in the config.json file
 4. Press Save to save the message for later use
 5. Press Send to send the message
+6. The message should be received by the EEG360 software

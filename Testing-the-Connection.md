@@ -14,3 +14,9 @@ But, instead of running EPrime you do the following:
 4. Press Save to save the message for later use
 5. Press Send to send the message
 6. The message should be received by the EEG360 software
+
+# Example Command
+## Show Valence Question
+"type=valence|text=How negative or positive did you feel <br> while watching the video?|amount=9|label1=Very Negative|label2=|label3=|label4=|label5=|label6=|label7=|label8=|label9=Very Positive"
+## Show 360 Video
+"type=360video|filename=TestVideo.mp4"

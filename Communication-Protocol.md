@@ -52,11 +52,10 @@ rotation=value used to rotate a video around its center point, handy for showing
 # type=360videoambisonic
 ### Description: 
 Displays a 360video in the VR environment with embedded ambisonic audio. 
-Accepted video format is: .mp4
+Accepted video format is: .mp4 (h264 or h265)
+Accepted audio format is: AAC (4 channel)
 ### Parameters:
-filename=the filename with extension as a string (e.g. “video.mp4”). \
-duration=[deze gebruiken we dan niet meer, toch? De video speelt gewoon tot het eind]. \
-rotation=value used to rotate a video around its center point, handy for showing videos from different angles (e.g., “0,90,0”) 
+filename=the filename with extension as a string (e.g. “video.mp4”).
 ### Return value:
 “OnScreen” Is send when the video is presented on the VR goggles.
 “Continue” Is send when the video has finished.\

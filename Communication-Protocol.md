@@ -49,6 +49,19 @@ rotation=value used to rotate a video around its center point, handy for showing
 “Continue” Is send when the video has finished.\
 “Error: description” Is send when the provided input cannot be processed.
 
+# type=360videoambisonic
+### Description: 
+Displays a 360video in the VR environment with embedded ambisonic audio. 
+Accepted video format is: .mp4
+### Parameters:
+filename=the filename with extension as a string (e.g. “video.mp4”). \
+duration=[deze gebruiken we dan niet meer, toch? De video speelt gewoon tot het eind]. \
+rotation=value used to rotate a video around its center point, handy for showing videos from different angles (e.g., “0,90,0”) 
+### Return value:
+“OnScreen” Is send when the video is presented on the VR goggles.
+“Continue” Is send when the video has finished.\
+“Error: description” Is send when the provided input cannot be processed.
+
 # type=valence 
 ### Description: 
 Shows a question with valence-type Self-assessment mannequins (SAM) as response options. There are 5 SAM options which can be expanded to 9 by adding neutral filler options in between. All answer options are buttons that have a highlight effect when pointed at, and can be selected through the controller trigger.
